@@ -24,3 +24,9 @@ test('adding item increases list length', () => {
   items.push({ id: 1, name: 'Test', price: 9.99 });
   assert.strictEqual(items.length, 1);
 });
+
+test('subtract function returns correct result', () => {
+  const subtract = (a, b) => a - b;
+  assert.strictEqual(subtract(10, 3), 7);
+  assert.strictEqual(subtract(0, 5), -5);
+});
