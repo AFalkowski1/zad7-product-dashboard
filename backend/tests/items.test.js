@@ -24,3 +24,6 @@ test('adding item increases list length', () => {
   items.push({ id: 1, name: 'Test', price: 9.99 });
   assert.strictEqual(items.length, 1);
 });
+test('celowy błąd - zły wynik', () => {
+  assert.strictEqual(1 + 1, 3);
+});
